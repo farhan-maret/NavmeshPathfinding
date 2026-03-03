@@ -1,0 +1,4 @@
+repository "NavmeshPathfinding 2026-03-03_13-36-22/NavmeshPathfinding@18968078939873@cloud"
+  path "/"
+    br "/main"
+    co "/main"
